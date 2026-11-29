@@ -12,11 +12,3 @@ paper_1_08.jpg
 paper_1_09.jpg
 paper_2_08.jpg
 paper_2_09.jpg
-paper_3_08.jpg
-paper_3_09.jpg
-paper_4_08.jpg
-paper_4_09.jpg
-paper_5_08.jpg
-paper_5_09.jpg
-paper_6_08.jpg
-paper_6_09.jpg
