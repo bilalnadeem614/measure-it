@@ -1,7 +1,8 @@
 arduino_10.jpg
-guide_10.jpg
-sim_10.jpg
 hdd_10.jpg
-phone_10.jpg
-paper_1_10.jpg
-paper_2_10.jpg
+bankcard_10.jpg
+paper_4x4_07.jpg
+paper_6x6_08.jpg
+paper_5x12_10.jpg
+paper_8x11_09.jpg
+paper_10x10_08.jpg
