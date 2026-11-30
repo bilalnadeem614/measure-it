@@ -17,3 +17,6 @@ Each box is ticked only with a number or a link beside it.
 - [ ] Hardware, camera model and image resolution stated in the docs.
 - [ ] Loom recorded (5 min or less), K1-K4 answered.
 - [ ] Everything I did not finish is listed here:
+
+## Notes on changes
+- 2026-11-30: Known limitation (declared): the calibration photos and the dataset photos have different frame sizes. `calibration/undistort.py` shifts the principal point by half the size difference, which assumes the same pixel scale and a centred frame. Unverified.

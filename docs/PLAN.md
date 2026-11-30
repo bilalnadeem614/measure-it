@@ -46,3 +46,8 @@ Current ruler readings are rounded to 0.5 cm (for example the bank card read 5 x
 
 ## Decision record
 (To be completed at the end: approach taken, approach rejected, cost of rejecting.)
+
+## Note 2026-11-30 (square size, ground truth, reported sides)
+- Why: the board was measured with a ruler at 200 mm (10 squares) by 160 mm (8 squares), so the square size used is 20.0 mm.
+- Ground truth so far covers Arduino (50x65 mm), HDD (79x125 mm) and bank card (50x80 mm), read to the nearest 0.5 cm or 1 mm. The paper rectangles have no readings yet and are excluded from error statistics until they do. Readings for items not in the dataset (guide, SIM card holder, phone) are not used.
+- Width is reported as the shorter side of the item and height as the longer side.
