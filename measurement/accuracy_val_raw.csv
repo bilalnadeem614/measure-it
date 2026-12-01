@@ -1,0 +1,17 @@
+image,item,status,reason,confidence,scale_px_per_mm_x,scale_px_per_mm_y,width_truth_mm,width_measured_mm,width_abs_error_mm,width_error_pct,height_truth_mm,height_measured_mm,height_abs_error_mm,height_error_pct
+arduino_08,arduino,measured,,0.979,13.2792,13.1491,50.0,57.2,7.2,14.4,65.0,70.97,5.97,9.18
+arduino_09,arduino,measured,,0.9745,14.523,14.6041,50.0,51.75,1.75,3.5,65.0,69.7,4.7,7.23
+hdd_08,hdd,measured,,0.9828,24.6625,24.2454,79.0,87.59,8.59,10.87,125.0,132.81,7.81,6.25
+hdd_09,hdd,measured,,0.9854,19.722,20.1794,79.0,87.92,8.92,11.29,125.0,130.89,5.89,4.71
+bankcard_08,bankcard,measured,,0.9809,24.2641,24.2325,50.0,54.77,4.77,9.54,80.0,88.22,8.22,10.27
+bankcard_09,bankcard,measured,,0.9814,24.1759,24.1872,50.0,53.15,3.15,6.3,80.0,83.98,3.98,4.98
+paper_4x4_05,paper_4x4,no ground truth,,0.976,18.3949,18.3968,,42.2,,,,42.51,,
+paper_4x4_06,paper_4x4,no ground truth,,0.9758,19.7037,19.7318,,42.34,,,,42.43,,
+paper_6x6_06,paper_6x6,no ground truth,,0.9834,20.9954,20.9224,,63.07,,,,63.59,,
+paper_6x6_07,paper_6x6,no ground truth,,0.9834,20.5704,20.6175,,62.52,,,,63.0,,
+paper_5x12_08,paper_5x12,no ground truth,,0.9862,20.4748,20.4508,,50.62,,,,121.32,,
+paper_5x12_09,paper_5x12,no ground truth,,0.9863,21.8056,21.851,,51.41,,,,122.36,,
+paper_8x11_07,paper_8x11,no ground truth,,0.989,17.7881,17.7877,,81.2,,,,113.12,,
+paper_8x11_08,paper_8x11,no ground truth,,0.9886,17.306,17.3122,,80.95,,,,110.17,,
+paper_10x10_06,paper_10x10,no ground truth,,0.9896,20.2482,20.1826,,102.06,,,,102.67,,
+paper_10x10_07,paper_10x10,no ground truth,,0.9884,19.3496,19.3424,,100.65,,,,101.66,,

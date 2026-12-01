@@ -1,0 +1,9 @@
+val, raw: 16 images, measured 6, no ground truth 10
+  abs_error_mm: mean 5.91, median 5.93, worst 8.92
+  error_pct: mean 8.21, median 8.21, worst 14.40
+same instances, undistorted: 6 images, measured 6
+  abs_error_mm: mean 6.17, median 6.27, worst 9.59
+  error_pct: mean 8.61, median 8.22, worst 13.74
+same instances, raw: 6 images, measured 6
+  abs_error_mm: mean 5.91, median 5.93, worst 8.92
+  error_pct: mean 8.21, median 8.21, worst 14.40

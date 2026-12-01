@@ -1,1 +1,44 @@
 train images: 48, val images: 16, torch 2.15.0+cpu, threads 4
+epoch 01 loss 1.3562 val_iou 0.3471 minutes 0.89 saved
+epoch 02 loss 1.0603 val_iou 0.4990 minutes 1.65 saved
+epoch 03 loss 0.9051 val_iou 0.6267 minutes 2.25 saved
+epoch 04 loss 0.8020 val_iou 0.7132 minutes 2.82 saved
+epoch 05 loss 0.7525 val_iou 0.7703 minutes 3.43 saved
+epoch 06 loss 0.6767 val_iou 0.8709 minutes 4.04 saved
+epoch 07 loss 0.6177 val_iou 0.8929 minutes 4.62 saved
+epoch 08 loss 0.5709 val_iou 0.9023 minutes 5.19 saved
+epoch 09 loss 0.5320 val_iou 0.9047 minutes 5.76 saved
+epoch 10 loss 0.5069 val_iou 0.9144 minutes 6.32 saved
+epoch 11 loss 0.4736 val_iou 0.9237 minutes 6.89 saved
+epoch 12 loss 0.4364 val_iou 0.9231 minutes 7.46
+epoch 13 loss 0.4072 val_iou 0.9147 minutes 8.02
+epoch 14 loss 0.3815 val_iou 0.9310 minutes 8.60 saved
+epoch 15 loss 0.3655 val_iou 0.9276 minutes 9.17
+epoch 16 loss 0.3348 val_iou 0.9288 minutes 9.74
+epoch 17 loss 0.3167 val_iou 0.9330 minutes 10.30 saved
+epoch 18 loss 0.2966 val_iou 0.9308 minutes 10.87
+epoch 19 loss 0.2746 val_iou 0.9383 minutes 11.43 saved
+epoch 20 loss 0.2666 val_iou 0.9380 minutes 12.00
+epoch 21 loss 0.2527 val_iou 0.9367 minutes 12.57
+epoch 22 loss 0.2411 val_iou 0.9416 minutes 13.18 saved
+epoch 23 loss 0.2236 val_iou 0.9401 minutes 13.82
+epoch 24 loss 0.2098 val_iou 0.9362 minutes 14.39
+epoch 25 loss 0.2031 val_iou 0.9297 minutes 15.00
+epoch 26 loss 0.1969 val_iou 0.9374 minutes 15.62
+epoch 27 loss 0.1823 val_iou 0.9392 minutes 16.25
+epoch 28 loss 0.1738 val_iou 0.9411 minutes 16.93
+epoch 29 loss 0.1633 val_iou 0.9366 minutes 17.60
+epoch 30 loss 0.1627 val_iou 0.9375 minutes 18.29
+epoch 31 loss 0.1570 val_iou 0.9384 minutes 18.94
+epoch 32 loss 0.1453 val_iou 0.9376 minutes 19.57
+epoch 33 loss 0.1380 val_iou 0.9354 minutes 20.23
+epoch 34 loss 0.1361 val_iou 0.9373 minutes 20.86
+epoch 35 loss 0.1284 val_iou 0.9355 minutes 21.46
+epoch 36 loss 0.1292 val_iou 0.9447 minutes 22.05 saved
+epoch 37 loss 0.1251 val_iou 0.9413 minutes 22.68
+epoch 38 loss 0.1193 val_iou 0.9404 minutes 23.30
+epoch 39 loss 0.1205 val_iou 0.9351 minutes 23.99
+epoch 40 loss 0.1127 val_iou 0.9308 minutes 24.72
+epoch 41 loss 0.1098 val_iou 0.9362 minutes 25.40
+stopped: time budget of 25 minutes reached
+best val IoU: 0.9447

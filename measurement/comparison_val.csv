@@ -1,0 +1,17 @@
+image,undistorted_status,raw_status,undistorted_reason,raw_reason,undistorted_width_measured_mm,raw_width_measured_mm,undistorted_width_abs_error_mm,raw_width_abs_error_mm,undistorted_width_error_pct,raw_width_error_pct,undistorted_height_measured_mm,raw_height_measured_mm,undistorted_height_abs_error_mm,raw_height_abs_error_mm,undistorted_height_error_pct,raw_height_error_pct
+arduino_08,measured,measured,,,56.87,57.2,6.87,7.2,13.74,14.4,71.11,70.97,6.11,5.97,9.4,9.18
+arduino_09,measured,measured,,,52.35,51.75,2.35,1.75,4.7,3.5,69.44,69.7,4.44,4.7,6.83,7.23
+hdd_08,measured,measured,,,88.59,87.59,9.59,8.59,12.14,10.87,132.63,132.81,7.63,7.81,6.1,6.25
+hdd_09,measured,measured,,,88.17,87.92,9.17,8.92,11.61,11.29,131.42,130.89,6.42,5.89,5.14,4.71
+bankcard_08,measured,measured,,,55.53,54.77,5.53,4.77,11.06,9.54,88.65,88.22,8.65,8.22,10.81,10.27
+bankcard_09,measured,measured,,,53.52,53.15,3.52,3.15,7.04,6.3,83.8,83.98,3.8,3.98,4.75,4.98
+paper_4x4_05,no ground truth,no ground truth,,,42.28,42.2,,,,,42.44,42.51,,,,
+paper_4x4_06,no ground truth,no ground truth,,,42.64,42.34,,,,,42.73,42.43,,,,
+paper_6x6_06,no ground truth,no ground truth,,,62.76,63.07,,,,,63.48,63.59,,,,
+paper_6x6_07,no ground truth,no ground truth,,,62.28,62.52,,,,,63.35,63.0,,,,
+paper_5x12_08,no ground truth,no ground truth,,,51.02,50.62,,,,,121.27,121.32,,,,
+paper_5x12_09,no ground truth,no ground truth,,,51.51,51.41,,,,,122.61,122.36,,,,
+paper_8x11_07,no ground truth,no ground truth,,,82.47,81.2,,,,,114.38,113.12,,,,
+paper_8x11_08,refused,no ground truth,"board scale not found: too few corners (2 spacings in x, need 20)",,,80.95,,,,,,110.17,,,,
+paper_10x10_06,no ground truth,no ground truth,,,102.05,102.06,,,,,103.57,102.67,,,,
+paper_10x10_07,no ground truth,no ground truth,,,101.08,100.65,,,,,101.82,101.66,,,,

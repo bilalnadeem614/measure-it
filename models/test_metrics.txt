@@ -1,0 +1,15 @@
+arduino_10: IoU 0.8878 precision 0.9753 recall 0.9082 score 0.9755
+hdd_10: IoU 0.9333 precision 0.9649 recall 0.9660 score 0.9844
+bankcard_10: IoU 0.9621 precision 0.9721 recall 0.9894 score 0.9828
+paper_4x4_07: IoU 0.8944 precision 0.8949 recall 0.9994 score 0.9759
+paper_6x6_08: IoU 0.9603 precision 0.9662 recall 0.9937 score 0.9816
+paper_5x12_10: IoU 0.9426 precision 0.9639 recall 0.9772 score 0.9865
+paper_8x11_09: IoU 0.9848 precision 0.9875 recall 0.9973 score 0.9887
+paper_10x10_08: IoU 0.9548 precision 0.9812 recall 0.9725 score 0.9893
+test images: 8
+mean mask IoU: 0.9400
+pixel precision: 0.9711
+pixel recall: 0.9784
+mAP@0.5: 1.0000
+mAP@0.5:0.95: 0.9175
+AP per IoU threshold: 0.50=1.0000 0.55=1.0000 0.60=1.0000 0.65=1.0000 0.70=1.0000 0.75=1.0000 0.80=1.0000 0.85=1.0000 0.90=0.7525 0.95=0.4224

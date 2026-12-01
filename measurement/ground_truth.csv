@@ -2,8 +2,8 @@ item,width_mm,height_mm
 arduino,50,65
 hdd,79,125
 bankcard,50,80
-paper_4x4,,
-paper_6x6,,
-paper_5x12,,
-paper_8x11,,
-paper_10x10,,
+paper_4x4,40,40
+paper_6x6,60,60
+paper_5x12,50,120
+paper_8x11,80,110
+paper_10x10,100,100

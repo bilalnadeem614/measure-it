@@ -1,0 +1,4 @@
+val, undistorted: 16 images, measured 6, no ground truth 9, refused 1
+  refused paper_8x11_08: board scale not found: too few corners (2 spacings in x, need 20)
+  abs_error_mm: mean 6.17, median 6.27, worst 9.59
+  error_pct: mean 8.61, median 8.22, worst 13.74

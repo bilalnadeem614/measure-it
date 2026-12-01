@@ -12,8 +12,8 @@ ROOT = Path(__file__).resolve().parents[1]
 IMAGES = ROOT / "dataset" / "undistorted"
 MASKS = ROOT / "dataset" / "masks"
 SPLITS = ROOT / "dataset" / "splits"
-# Temporary: mask is being fixed. Empty this set once it is, before test evaluation.
-EXCLUDED = {"paper_8x11_09"}
+# Image stems to leave out of every split.
+EXCLUDED = set()
 
 
 def read_split(name):

@@ -1,0 +1,9 @@
+image,undistorted_status,raw_status,undistorted_reason,raw_reason,undistorted_width_measured_mm,raw_width_measured_mm,undistorted_width_abs_error_mm,raw_width_abs_error_mm,undistorted_width_error_pct,raw_width_error_pct,undistorted_height_measured_mm,raw_height_measured_mm,undistorted_height_abs_error_mm,raw_height_abs_error_mm,undistorted_height_error_pct,raw_height_error_pct
+arduino_10,measured,measured,,,54.11,54.28,4.11,4.28,8.22,8.56,72.52,72.0,7.52,7.0,11.57,10.77
+hdd_10,measured,measured,,,85.44,85.69,6.44,6.69,8.15,8.47,135.52,135.4,10.52,10.4,8.42,8.32
+bankcard_10,measured,measured,,,54.03,54.86,4.03,4.86,8.06,9.72,82.53,83.15,2.53,3.15,3.16,3.94
+paper_4x4_07,measured,measured,,,41.19,41.05,1.19,1.05,2.97,2.62,41.19,41.1,1.19,1.1,2.97,2.75
+paper_6x6_08,measured,measured,,,60.62,61.23,0.62,1.23,1.03,2.05,61.7,61.39,1.7,1.39,2.83,2.32
+paper_5x12_10,refused,measured,"board scale not found: too few corners (9 spacings in x, need 20)",,,50.79,,0.79,,1.58,,120.87,,0.87,,0.73
+paper_8x11_09,measured,measured,,,83.17,82.75,3.17,2.75,3.96,3.44,111.6,111.25,1.6,1.25,1.45,1.14
+paper_10x10_08,refused,measured,"board scale not found: too few corners (14 spacings in x, need 20)",,,101.44,,1.44,,1.44,,102.17,,2.17,,2.17

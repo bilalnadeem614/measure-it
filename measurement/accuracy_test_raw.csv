@@ -1,0 +1,9 @@
+image,item,status,reason,confidence,scale_px_per_mm_x,scale_px_per_mm_y,width_truth_mm,width_measured_mm,width_abs_error_mm,width_error_pct,height_truth_mm,height_measured_mm,height_abs_error_mm,height_error_pct
+arduino_10,arduino,measured,,0.976,12.8645,12.769,50.0,54.28,4.28,8.56,65.0,72.0,7.0,10.77
+hdd_10,hdd,measured,,0.9843,24.6334,24.8308,79.0,85.69,6.69,8.47,125.0,135.4,10.4,8.32
+bankcard_10,bankcard,measured,,0.9831,26.2137,26.1653,50.0,54.86,4.86,9.72,80.0,83.15,3.15,3.94
+paper_4x4_07,paper_4x4,measured,,0.9767,19.8799,19.8994,40.0,41.05,1.05,2.62,40.0,41.1,1.1,2.75
+paper_6x6_08,paper_6x6,measured,,0.9819,21.8542,21.8417,60.0,61.23,1.23,2.05,60.0,61.39,1.39,2.32
+paper_5x12_10,paper_5x12,measured,,0.9867,20.8044,20.767,50.0,50.79,0.79,1.58,120.0,120.87,0.87,0.73
+paper_8x11_09,paper_8x11,measured,,0.9889,21.6273,21.6214,80.0,82.75,2.75,3.44,110.0,111.25,1.25,1.14
+paper_10x10_08,paper_10x10,measured,,0.9896,20.1103,20.2018,100.0,101.44,1.44,1.44,100.0,102.17,2.17,2.17

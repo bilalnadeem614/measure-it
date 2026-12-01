@@ -1,0 +1,9 @@
+test, raw: 8 images, measured 8
+  abs_error_mm: mean 3.15, median 1.80, worst 10.40
+  error_pct: mean 4.38, median 2.69, worst 10.77
+same instances, undistorted: 6 images, measured 6
+  abs_error_mm: mean 3.72, median 2.85, worst 10.52
+  error_pct: mean 5.23, median 3.56, worst 11.57
+same instances, raw: 6 images, measured 6
+  abs_error_mm: mean 3.76, median 2.95, worst 10.40
+  error_pct: mean 5.34, median 3.69, worst 10.77

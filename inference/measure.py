@@ -18,9 +18,9 @@ sys.path[:0] = [str(ROOT / "calibration"), str(ROOT / "models")]
 from model import MASK_THRESHOLD, load_model, predict  # noqa: E402
 from undistort import PARAMS_PATH, undistort  # noqa: E402
 
-MIN_AREA_FRACTION = 0.005     # smallest mask, as a fraction of the image, that counts as an object
-MIN_CONFIDENCE = 0.80         # smallest mean foreground probability inside the mask
-MIN_SPACINGS = 6              # fewest neighbouring-corner distances needed on each axis
+MIN_AREA_FRACTION = 0.01      # smallest mask, as a fraction of the image, that counts as an object
+MIN_CONFIDENCE = 0.95         # smallest mean foreground probability inside the mask
+MIN_SPACINGS = 20             # fewest neighbouring-corner distances needed on each axis
 MAX_SCALE_MISMATCH = 0.05     # largest relative x/y scale difference before "tilted plane"
 DILATE_FRACTION = 0.03        # margin around the mask where corners are ignored (of image width)
 CORNER_QUALITY = 0.2          # cv2.goodFeaturesToTrack quality level

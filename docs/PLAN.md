@@ -45,9 +45,17 @@ The photos were taken with the printed checkerboard as the background and with n
 Current ruler readings are rounded to 0.5 cm (for example the bank card read 5 x 8 cm, whereas standard cards are about 5.4 x 8.56 cm). This puts about 5 mm of uncertainty on the reference and the ground truth. All accuracy results below that level are not interpretable until the items are re-measured in mm. If not re-measured, this limit is stated in the results.
 
 ## Decision record
-(To be completed at the end: approach taken, approach rejected, cost of rejecting.)
+- Approach taken: the printed checkerboard under the item is the scale reference (Plan change 3).
+- Approach rejected: a bank card in the frame as the reference object (the original plan).
+- Why: the photos were already taken on the checkerboard with no bank card in the frame.
+- Cost: no second segmentation class or card-based scale; the item hides part of the board, the high-contrast background makes segmentation harder, and measurement is refused when too few board corners are found (2 of 8 test images, undistorted).
 
 ## Note 2026-11-30 (square size, ground truth, reported sides)
 - Why: the board was measured with a ruler at 200 mm (10 squares) by 160 mm (8 squares), so the square size used is 20.0 mm.
 - Ground truth so far covers Arduino (50x65 mm), HDD (79x125 mm) and bank card (50x80 mm), read to the nearest 0.5 cm or 1 mm. The paper rectangles have no readings yet and are excluded from error statistics until they do. Readings for items not in the dataset (guide, SIM card holder, phone) are not used.
 - Width is reported as the shorter side of the item and height as the longer side.
+
+## Note 2026-12-01 (corrections)
+- The paper rectangles now have ground truth: nominal cut sizes converted from cm, not re-measured in mm. They are included in the error statistics. This replaces the statement in the 2026-11-30 note that they have no readings.
+- Resolution was not constant in the dataset files: the photos are cropped (width 2191 to 4592 px, height 2982 to 6595 px), unlike the "resolution locked" statement in Setup.
+- There are 8 items, and the test split has 8 images, so the test accuracy table has fewer than the 10 instances stated in Setup.

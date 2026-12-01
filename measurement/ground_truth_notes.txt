@@ -1,0 +1,2 @@
+The paper values are the nominal cut sizes I converted from cm, not re-measured in mm.
+The arduino, hdd and bankcard values are as I measured them earlier.
