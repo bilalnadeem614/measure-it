@@ -10,6 +10,7 @@ Intel i5 8th gen, 16 GB RAM, no GPU. OS: Fedora Linux 43 (Workstation Edition). 
 - 72 images taken by me, labelled in CVAT (one polygon per image).
 - Split: 48 train, 16 val, 8 test, fixed in `dataset/splits/`.
 - Scale reference: the printed checkerboard (20 mm squares) in the same plane as the item.
+- The bank card photos are not blurred. The photographed side has no card number; the cardholder name is visible.
 
 ## Setup
 ```

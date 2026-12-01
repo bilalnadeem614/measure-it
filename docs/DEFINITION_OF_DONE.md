@@ -15,7 +15,7 @@ Each box is ticked only with a number or a link beside it.
 - [x] Decision record completed in the Plan. Evidence: `docs/PLAN.md`, Decision record.
 - [x] Weights SHA-256 in README, seed and library versions pinned. Evidence: `README.md`, seed 42, `requirements.txt`.
 - [x] Hardware, camera model and image resolution stated in the docs. Evidence: `OBJECTIVES.md`.
-- [ ] Loom recorded (5 min or less), K1-K4 answered. Loom sent by email, not linked here because the repository is public.
+- [x] Loom recorded (5 min or less), K1-K4 answered. Loom sent by email, not linked here because the repository is public.
 - [x] Everything I did not finish is listed here: speed target, breaking condition, accuracy table with 10+ test instances.
 
 ## Notes on changes
