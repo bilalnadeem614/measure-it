@@ -1,0 +1,14 @@
+architecture: Unet
+encoder: resnet18
+encoder_weights: imagenet
+input_size: 384
+classes: 1
+loss: bce+dice
+optimizer: adam
+learning_rate: 0.0003
+batch_size: 8
+epochs: 60
+max_minutes: 25
+brightness_range: 0.2
+mask_threshold: 0.5
+seed: 42
